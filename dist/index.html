@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('color-scheme');
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (stored === 'light' || stored === 'dark') {
+            meta.setAttribute('content', stored);
+            document.documentElement.setAttribute('data-theme', stored);
+          } else {
+            var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.setAttribute('data-theme', sysDark ? 'dark' : 'light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <title>Abdul Rahman M — Computer Science Engineer &amp; Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Abdul Rahman M — Computer Science Engineering student at M.I.E.T. Engineering College, Trichy, Full-Stack Developer, and Founder of Zetabyt."
+    />
+    <meta name="author" content="Abdul Rahman M" />
+    <meta property="og:title" content="Abdul Rahman M — Full-Stack Developer &amp; Founder of Zetabyt" />
+    <meta
+      property="og:description"
+      content="Building ideas into digital experiences. Explore projects, technical skills, and Zetabyt."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-D8cDGndr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ANQ5gQwI.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
